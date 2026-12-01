@@ -1,4 +1,4 @@
-# softprodigit
-First git repo
+# Handwritten Digit recognition
+A deep Learning project That predicts digit(0-9) from mnist dataset.
 <br>
-This is my first project that i have made during internship named as Digit Recognition.
+I have used ANN.python,Tensorflow and streamlit.
