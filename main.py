@@ -11,7 +11,7 @@ from PIL import Image
 import numpy as np
 import cv2
 # Load model-:
-model=tf.keras.models.load_model("ann_model.keras")
+model=tf.keras.models.load_model("ANN_model.keras")
 #specify the title-:
 st.title("🔢Digit Recognition System ")
 st.subheader("🧠 Artificial Neural Network")
